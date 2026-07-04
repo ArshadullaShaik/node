@@ -23,7 +23,7 @@ app.listen(3000,(req,res)=>{
             case "/":
                 res.end("Homepage");
                 break;
-            case "/signup":
+            case "/signup": 
                 if(req.method=="GET") res.end("This is a signup form");
                     else if(req.method=="POST")
                 {//db query
