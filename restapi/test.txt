@@ -1,0 +1,3 @@
+Schemna - Define the stucture
+Schema - model
+using model 
