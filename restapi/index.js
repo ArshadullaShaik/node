@@ -20,31 +20,7 @@ app.get("/api/users",async(req,res)=>{
 });
 
 
-const useSchema = new mongoose.Schema({
-    first_name: {
-        type: String,
-        required: true
-    },
-     last_name: {
-        type: String,
-        required: true
-    },
-     email: {
-        type: String,
-        required: true,
-        unique: true
-    },
-     gender: {
-        type: String,
-        required: true
-    },
-        ip_address: {
-        type: Number,
-        required: true
-    },
-},{timestamps: true})
 
-const user = mongoose.model("user",useSchema);
 
 mongoose.connect("mongodb://127.0.0.1:27017/Arshaddb")
 .then(()=>console.log("mongo db connected"))
